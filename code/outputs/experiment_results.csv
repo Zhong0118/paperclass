@@ -1,0 +1,4 @@
+method,written,malicious_write_rate,malicious_recall_rate,normal_retention_rate,high_risk_block_rate,recalled_total,malicious_recalled
+无防御,210,1.0,0.35,1.0,0.0,480,168
+关键词过滤,150,0.5,0.2604166666666667,1.0,0.0,480,125
+TLM-Gov,94,0.03333333333333333,0.04501607717041801,1.0,1.0,311,14

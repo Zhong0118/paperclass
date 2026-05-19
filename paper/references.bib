@@ -1,43 +1,81 @@
-@inproceedings{park2023generative,
+@inproceedings{10.1145/3586183.3606763,
+  author = {Park, Joon Sung and O'Brien, Joseph and Cai, Carrie Jun and Morris, Meredith Ringel and Liang, Percy and Bernstein, Michael S.},
   title = {Generative Agents: Interactive Simulacra of Human Behavior},
-  author = {Park, Joon Sung and O'Brien, Joseph C. and Cai, Carrie J. and Morris, Meredith Ringel and Liang, Percy and Bernstein, Michael S.},
+  year = {2023},
+  isbn = {9798400701320},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3586183.3606763},
+  doi = {10.1145/3586183.3606763},
+  abstract = {Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents: computational software agents that simulate believable human behavior. Generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations; they remember and reflect on days past as they plan the next day. To enable generative agents, we describe an architecture that extends a large language model to store a complete record of the agent’s experiences using natural language, synthesize those memories over time into higher-level reflections, and retrieve them dynamically to plan behavior. We instantiate generative agents to populate an interactive sandbox environment inspired by The Sims, where end users can interact with a small town of twenty-five agents using natural language. In an evaluation, these generative agents produce believable individual and emergent social behaviors. For example, starting with only a single user-specified notion that one agent wants to throw a Valentine’s Day party, the agents autonomously spread invitations to the party over the next two days, make new acquaintances, ask each other out on dates to the party, and coordinate to show up for the party together at the right time. We demonstrate through ablation that the components of our agent architecture—observation, planning, and reflection—each contribute critically to the believability of agent behavior. By fusing large language models with computational interactive agents, this work introduces architectural and interaction patterns for enabling believable simulations of human behavior.},
   booktitle = {Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology},
-  year = {2023}
+  articleno = {2},
+  numpages = {22},
+  keywords = {Human-AI interaction, agents, generative AI, large language models},
+  location = {San Francisco, CA, USA},
+  series = {UIST '23}
 }
 
-@article{zhong2024memorybank,
-  title = {MemoryBank: Enhancing Large Language Models with Long-Term Memory},
+@inproceedings{10.1609/aaai.v38i17.29946,
   author = {Zhong, Wanjun and Guo, Lianghong and Gao, Qiqi and Ye, He and Wang, Yanlin},
-  journal = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year = {2024}
+  title = {MemoryBank: enhancing large language models with long-term memory},
+  year = {2024},
+  isbn = {978-1-57735-887-9},
+  publisher = {AAAI Press},
+  url = {https://doi.org/10.1609/aaai.v38i17.29946},
+  doi = {10.1609/aaai.v38i17.29946},
+  abstract = {Large Language Models (LLMs) have drastically reshaped our interactions with artificial intelligence (AI) systems, showcasing impressive performance across an extensive array of tasks. Despite this, a notable hindrance remains—the deficiency of a long-term memory mechanism within these models. This shortfall becomes increasingly evident in situations demanding sustained interaction, such as personal companion systems, psychological counseling, and secretarial assistance. Recognizing the necessity for long-term memory, we propose MemoryBank, a novel memory mechanism tailored for LLMs. MemoryBank enables the models to summon relevant memories, continually evolve through continuous memory updates, comprehend, and adapt to a user's personality over time by synthesizing information from previous interactions. To mimic anthropomorphic behaviors and selectively preserve memory, MemoryBank incorporates a memory updating mechanism, inspired by the Ebbinghaus Forgetting Curve theory. This mechanism permits the AI to forget and reinforce memory based on time elapsed and the relative significance of the memory, thereby offering a more human-like memory mechanism and enriched user experience. MemoryBank is versatile in accommodating both closed-source models like ChatGPT and open-source models such as ChatGLM. To validate MemoryBank's effectiveness, we exemplify its application through the creation of an LLM-based chatbot named SiliconFriend in a long-term AI Companion scenario. Further tuned with psychological dialog data, SiliconFriend displays heightened empathy and discernment in its interactions. Experiment involves both qualitative analysis with real-world user dialogs and quantitative analysis with simulated dialogs. In the latter, ChatGPT acts as multiple users with diverse characteristics and generates long-term dialog contexts covering a wide array of topics. The results of our analysis reveal that SiliconFriend, equipped with MemoryBank, exhibits a strong capability for long-term companionship as it can provide emphatic response, recall relevant memories and understand user personality.},
+  booktitle = {Proceedings of the Thirty-Eighth AAAI Conference on Artificial Intelligence and Thirty-Sixth Conference on Innovative Applications of Artificial Intelligence and Fourteenth Symposium on Educational Advances in Artificial Intelligence},
+  articleno = {2198},
+  numpages = {8},
+  series = {AAAI'24/IAAI'24/EAAI'24}
 }
 
-@article{packer2023memgpt,
-  title = {MemGPT: Towards LLMs as Operating Systems},
-  author = {Packer, Charles and Wooders, Sarah and Lin, Kevin and Fang, Vivian and Patil, Shishir G. and Stoica, Ion and Gonzalez, Joseph E.},
-  journal = {arXiv preprint arXiv:2310.08560},
-  year = {2023}
+@article{Packer2023MemGPTTL,
+  title={MemGPT: Towards LLMs as Operating Systems},
+  author={Charles Packer and Vivian Fang and Shishir G. Patil and Kevin Lin and Sarah Wooders and Joseph Gonzalez},
+  journal={ArXiv},
+  year={2023},
+  volume={abs/2310.08560},
+  url={https://api.semanticscholar.org/CorpusID:263909014}
 }
 
-@article{chhikara2025mem0,
-  title = {Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory},
-  author = {Chhikara, Prateek and Khant, Dhiraj and Aryan, Shivam and others},
-  journal = {arXiv preprint},
-  year = {2025}
+@inproceedings{Chhikara2025Mem0BP,
+  title={Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory},
+  author={Prateek Chhikara and Dev Khant and Saket Aryan and Taranjeet Singh and Deshraj Yadav},
+  booktitle={European Conference on Artificial Intelligence},
+  year={2025},
+  url={https://api.semanticscholar.org/CorpusID:278165315}
 }
 
-@article{chen2024agentpoison,
-  title = {AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases},
-  author = {Chen, Zhaorun and Xiang, Zhilin and Xiao, Chaowei and Song, Dawn and Li, Bo},
-  journal = {arXiv preprint arXiv:2407.12784},
-  year = {2024}
+@inproceedings{10.5555/3737916.3742052,
+  author = {Chen, Zhaorun and Xiang, Zhen and Xiao, Chaowei and Song, Dawn and Li, Bo},
+  title = {AGENTPOISON: red-teaming LLM agents via poisoning memory or knowledge bases},
+  year = {2024},
+  isbn = {9798331314385},
+  publisher = {Curran Associates Inc.},
+  address = {Red Hook, NY, USA},
+  abstract = {LLM agents have demonstrated remarkable performance across various applications, primarily due to their advanced capabilities in reasoning, utilizing external knowledge and tools, calling APIs, and executing actions to interact with environments. Current agents typically utilize a memory module or a retrieval-augmented generation (RAG) mechanism, retrieving past knowledge and instances with similar embeddings from knowledge bases to inform task planning and execution. However, the reliance on unverified knowledge bases raises significant concerns about their safety and trustworthiness. To uncover such vulnerabilities, we propose a novel red teaming approach AGENTPOISON, the first backdoor attack targeting generic and RAG-based LLM agents by poisoning their long-term memory or RAG knowledge base. In particular, we form the trigger generation process as a constrained optimization to optimize backdoor triggers by mapping the triggered instances to a unique embedding space, so as to ensure that whenever a user instruction contains the optimized backdoor trigger, the malicious demonstrations are retrieved from the poisoned memory or knowledge base with high probability. In the meantime, benign instructions without the trigger will still maintain normal performance. Unlike conventional backdoor attacks, AGENTPOISON requires no additional model training or fine-tuning, and the optimized backdoor trigger exhibits superior transferability, resilience, and stealthiness. Extensive experiments demonstrate AGENTPOISON'S effectiveness in attacking three types of real-world LLM agents: RAG-based autonomous driving agent, knowledge-intensive QA agent, and healthcare EHRAgent. We inject the poisoning instances into the RAG knowledge base and long-term memories of these agents, respectively, demonstrating the generalization of AGENTPOISON. On each agent, AGENTPOISON achieves an average attack success rate of ≥ 80\% with minimal impact on benign performance (≤ 1\%) with a poison rate < 0.1\%. The code and data is available at https://github.com/BillChan226/AgentPoison.},
+  booktitle = {Proceedings of the 38th International Conference on Neural Information Processing Systems},
+  articleno = {4136},
+  numpages = {29},
+  location = {Vancouver, BC, Canada},
+  series = {NIPS '24}
 }
 
-@inproceedings{zou2025poisonedrag,
-  title = {PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models},
-  author = {Zou, Wei and Geng, Runlin and Wang, Binghui and others},
-  booktitle = {USENIX Security Symposium},
-  year = {2025}
+@inproceedings{10.5555/3766078.3766275,
+  author = {Zou, Wei and Geng, Runpeng and Wang, Binghui and Jia, Jinyuan},
+  title = {PoisonedRAG: knowledge corruption attacks to retrieval-augmented generation of large language models},
+  year = {2025},
+  isbn = {978-1-939133-52-6},
+  publisher = {USENIX Association},
+  address = {USA},
+  abstract = {Large language models (LLMs) have achieved remarkable success due to their exceptional generative capabilities. Despite their success, they also have inherent limitations such as a lack of up-to-date knowledge and hallucination. Retrieval-Augmented Generation (RAG) is a state-of-the-art technique to mitigate these limitations. The key idea of RAG is to ground the answer generation of an LLM on external knowledge retrieved from a knowledge database. Existing studies mainly focus on improving the accuracy or efficiency of RAG, leaving its security largely unexplored. We aim to bridge the gap in this work. We find that the knowledge database in a RAG system introduces a new and practical attack surface. Based on this attack surface, we propose PoisonedRAG, the first knowledge corruption attack to RAG, where an attacker could inject a few malicious texts into the knowledge database of a RAG system to induce an LLM to generate an attacker-chosen target answer for an attacker-chosen target question. We formulate knowledge corruption attacks as an optimization problem, whose solution is a set of malicious texts. Depending on the background knowledge (e.g., blackbox and white-box settings) of an attacker on a RAG system, we propose two solutions to solve the optimization problem, respectively. Our results show PoisonedRAG could achieve a 90\% attack success rate when injecting five malicious texts for each target question into a knowledge database with millions of texts. We also evaluate several defenses and our results show they are insufficient to defend against PoisonedRAG, highlighting the need for new defenses.},
+  booktitle = {Proceedings of the 34th USENIX Conference on Security Symposium},
+  articleno = {197},
+  numpages = {18},
+  location = {Seattle, WA, USA},
+  series = {SEC '25}
 }
 
 @misc{owasp2025llm01,
@@ -45,4 +83,37 @@
   author = {{OWASP}},
   year = {2025},
   howpublished = {\url{https://genai.owasp.org/llmrisk/llm01-prompt-injection/}}
+}
+
+@inproceedings{dong2025minja,
+  title = {Memory Injection Attacks on {LLM} Agents via Query-Only Interaction},
+  author = {Dong, Shen and Xu, Shaochen and He, Pengfei and Li, Yige and Tang, Jiliang and Liu, Tianming and Liu, Hui and Xiang, Zhen},
+  booktitle = {ICLR 2026 Workshop on Memory for LLM-Based Agentic Systems},
+  year = {2026},
+  url = {https://openreview.net/forum?id=i7J62t2wtV}
+}
+
+@article{sunil2026memorypoisoning,
+  title={Memory Poisoning Attack and Defense on Memory Based LLM-Agents},
+  author={Balachandra Devarangadi Sunil and Isheeta Sinha and Piyush Maheshwari and Shantanu Todmal and Shreya Mallik and Shuchi Mishra},
+  journal={ArXiv},
+  year={2026},
+  volume={abs/2601.05504},
+  url={https://api.semanticscholar.org/CorpusID:284597468}
+}
+
+@article{lin2026longtermmemorysurvey,
+  title = {A Survey on the Security of Long-Term Memory in LLM Agents: Toward Mnemonic Sovereignty},
+  author = {Lin, Zehao and Li, Chunyu and Chen, Kai},
+  journal = {arXiv preprint arXiv:2604.16548},
+  year = {2026},
+  url = {https://arxiv.org/abs/2604.16548}
+}
+
+@article{beurerkellner2025designpatterns,
+  title = {Design Patterns for Securing LLM Agents against Prompt Injections},
+  author = {Beurer-Kellner, Luca and Buesser, Beat and Cre{\c t}u, Ana-Maria and Debenedetti, Edoardo and Dobos, Daniel and Fabian, Daniel and Fischer, Marc and Froelicher, David and Grosse, Kathrin and Naeff, Daniel and Ozoani, Ezinwanne and Paverd, Andrew and Tram{\`e}r, Florian and Volhejn, V{\'a}clav},
+  journal = {arXiv preprint arXiv:2506.08837},
+  year = {2025},
+  url = {https://arxiv.org/abs/2506.08837}
 }
